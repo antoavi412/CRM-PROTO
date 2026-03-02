@@ -1,0 +1,9 @@
+﻿≡ƒÜÇ Running AI automation...
+Identified 1 gold customers.
+[SMS Bypassed] Missing Twilio credentials. Would have sent: ""Alice, thanks for 10 purchases! Spend $5000 & get 20% off next buy"" to +911234567890
+Email sent to abishekkr15112007@gmail.com
+Γ£à Sent personalized message to Alice
+CSV report saved: segmentation_report.csv
+PDF report saved: segmentation_report_pdf.pdf
+≡ƒôè Reports saved successfully.
+Γ£à Automation complete!

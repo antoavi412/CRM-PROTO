@@ -1,0 +1,4 @@
+"category","title","details"
+"Cluster Description","Customer Segments Overview","The customer base can be divided into 2 distinct clusters, each with unique characteristics. Cluster 1 has a centroid of [0,0,0,1] and comprises 1 customer, while Cluster 2 has a centroid of [1,1,1,0] and also comprises 1 customer."
+"Revenue Insight","Small Customer Base","With only 2 customers in total, the revenue streams may be limited. It is essential to focus on retaining these customers and exploring opportunities to expand the customer base."
+"Recommendation","Targeted Marketing Strategies","Develop targeted marketing strategies to cater to the unique needs of each cluster. For Cluster 1, focus on features represented by the centroid [0,0,0,1], while for Cluster 2, emphasize features represented by [1,1,1,0]."

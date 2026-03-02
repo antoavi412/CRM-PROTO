@@ -1,0 +1,6 @@
+﻿
+> frontend@3.0.0 build
+> tsc -b && vite build
+
+src/pages/OnlineStore.tsx(9,42): error TS6133: 'Clock' is declared but its value is never read.
+src/pages/Shop.tsx(4,105): error TS6133: 'SlidersHorizontal' is declared but its value is never read.

@@ -1,0 +1,39 @@
+﻿≡ƒÜÇ Running AI automation...
+Identified 1 gold customers.
+node.exe : Γ¥î Failed to message Alice: Error: username 
+is required
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Γ¥î Failed 
+    to m...ame is required:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    at C:\Users\Alwin\Desktop\crm\Astro_CRM\backend\node
+_modules\twilio\lib\base\BaseTwilio.js:139:31
+    at Twilio.request (C:\Users\Alwin\Desktop\crm\Astro_
+CRM\backend\node_modules\twilio\lib\base\BaseTwilio.js:1
+40:23)
+    at Api.request (C:\Users\Alwin\Desktop\crm\Astro_CRM
+\backend\node_modules\twilio\lib\base\Domain.js:47:28)
+    at V2010.request (C:\Users\Alwin\Desktop\crm\Astro_C
+RM\backend\node_modules\twilio\lib\base\Version.js:90:29
+)
+    at V2010.create (C:\Users\Alwin\Desktop\crm\Astro_CR
+M\backend\node_modules\twilio\lib\base\Version.js:105:30
+)
+    at instance.create (C:\Users\Alwin\Desktop\crm\Astro
+_CRM\backend\node_modules\twilio\lib\rest\api\v2010\acco
+unt\message.js:374:77)
+    at sendSMS (C:\Users\Alwin\Desktop\crm\Astro_CRM\bac
+kend\src\services\messageService.ts:10:25)
+    at runAutomation (C:\Users\Alwin\Desktop\crm\Astro_C
+RM\backend\src\scheduler.ts:62:15)
+    at process.processTicksAndRejections 
+(node:internal/process/task_queues:104:5)
+CSV report saved: segmentation_report.csv
+PDF report saved: segmentation_report_pdf.pdf
+≡ƒôè Reports saved successfully.
+Γ£à Automation complete!
